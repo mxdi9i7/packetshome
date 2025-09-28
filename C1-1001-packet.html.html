@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>国庆作业包 - FS Education</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @media print {
+            .page-break { page-break-before: always; }
+            .no-print { display: none; }
+        }
+        pre { 
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            border-radius: 0.375rem;
+            padding: 1rem;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+        }
+        code {
+            background: #fef3c7;
+            padding: 0.125rem 0.25rem;
+            border-radius: 0.25rem;
+            font-size: 0.9em;
+        }
+        .answer-line {
+            display: inline-block;
+            width: 200px;
+            border-bottom: 1px solid #9ca3af;
+            margin: 0 8px;
+        }
+        .short-answer {
+            display: inline-block;
+            width: 100px;
+            border-bottom: 1px solid #9ca3af;
+            margin: 0 4px;
+        }
+        @page {
+            margin: 2cm;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+    <div class="max-w-4xl mx-auto p-8">
+        <!-- Header -->
+        <div class="text-center mb-8 border-b-4 border-blue-600 pb-6">
+            <h1 class="text-4xl font-bold mb-4">国庆作业包 🐢🎉</h1>
+            <div class="text-lg font-semibold text-blue-700">
+                <p class="text-2xl mb-2">FS Education</p>
+                <p class="text-base text-gray-600">未来领域 | 编程 | 机器人 | 奥数 | 物理</p>
+            </div>
+        </div>
+
+        <!-- Welcome Message -->
+        <div class="bg-yellow-50 border-2 border-yellow-300 rounded-lg p-6 mb-8">
+            <h3 class="text-xl font-bold text-center mb-4">亲爱的同学们，国庆快乐！🎉</h3>
+            <div class="space-y-3 text-gray-700">
+                <p>欢迎打开这份特别的国庆作业包！这个假期，让我们一起在编程的世界里探险吧！记得我们学过的乌龟朋友们吗？它们都在这份作业里等着你哦！</p>
+                <p>完成这份作业包不仅能帮你巩固所学的知识，还能让你的编程技能更上一层楼。请认真完成每一道题，写字要工整，代码要清晰。记住：<strong>编程就像给乌龟朋友下达指令，要清楚、要耐心！</strong></p>
+                <div class="bg-gradient-to-r from-yellow-400 to-orange-400 text-white text-center py-3 px-6 rounded-lg mt-4 font-bold text-lg">
+                    🏆 特别奖励：完成最认真、最优秀的作业包将获得神秘大奖！ 🏆
+                </div>
+                <p class="text-center font-semibold">加油，同学们！期待看到你们精彩的作业！</p>
+            </div>
+        </div>
+
+        <!-- Part 1: Python Programming -->
+        <section class="mb-12">
+            <div class="bg-blue-600 text-white p-4 rounded-t-lg">
+                <h2 class="text-2xl font-bold">第一部分：Python Turtle 编程练习题（20题）✏️</h2>
+                <p class="text-lg mt-1">总分：50分（每题2.5分）</p>
+            </div>
+            
+            <div class="border-2 border-blue-600 border-t-0 rounded-b-lg p-6">
+                <!-- Basic Exercises -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-bold bg-blue-100 p-3 rounded mb-4">基础练习（1-10题）（25分）</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="bg-gray-50 p-4 rounded">
+                            <p class="font-bold mb-2">1. 创建一只叫 <code>leo</code> 的乌龟，让它画一个边长为 80 像素的正方形。记得要导入 turtle 库哦！<span class="text-blue-600 ml-2">（2.5分）</span></p>
+                            <pre class="mt-2">import turtle
+leo = turtle.Turtle()
+# 继续写代码让leo画正方形...</pre>
+                        </div>
+
+                        <div class="bg-gray-50 p-4 rounded">
+                            <p class="font-bold mb-2">2. 如果 <code>mikey</code> 要画一个正三角形，它在每个角需要转多少度？为什么？（提示：想想 360 ÷ 3）<span class="text-blue-600 ml-2">（2.5分）</span></p>
+                        </div>
+
+                        <div class="bg-gray-50 p-4 rounded">
+                            <p class="font-bold mb-2">3. 帮助 <code>alex</code> 完成画三角形的代码（边长 120）：<span class="text-blue-600 ml-2">（2.5分）</span></p>
+                            <pre class="mt-2">import turtle
+alex = turtle.Turtle()
+alex.forward(120)
+alex.left(_____)  # 填入角度
+alex.forward(120)
+alex.left(_____)  # 填入角度
+alex.forward(120)
+alex.left(_____)  # 填入角度</pre>
+                        </div>
+
+                        <div class="bg-gray-50 p-4 rounded">
+                            <p class="font-bold mb-2">4. 看看下面的代码，<code>bob</code> 会画出什么形状？<span class="text-blue-600 ml-2">（2.5分）</span></p>
+                            <pre class="mt-2">import turtle
+bob = turtle.Turtle()
+bob.forward(100)
+bob.right(90)
+bob.forward(100)
+bob.right(90)
+bob.forward(100)
+bob.right(90)
+bob.forward(100)</pre>
+                        </div>
+
+                        <div class="bg-gray-50 p-4 rounded">
+                            <p class="font-bold mb-2">5. 让你的乌龟 <code>donnie</code> 画一个长方形（长 180 像素，宽 60 像素）。写出完整的代码！<span class="text-blue-600 ml-2">（2.5分）</span></p>
+                        </div>
+
+                        <div class="bg-gray-50 p-4 rounded">
+                            <p class="font-bold mb-2">6. 完成字符串拼接，让句子完整：<span class="text-blue-600 ml-2">（2.5分）</span></p>
+                            <pre class="mt-2">name = "Leo"
+greeting = "你好，"
+message = _____ + _____ + "！让我们一起学 Python！"
+print(message)</pre>
+                        </div>
+
+                        <div class="bg-gray-50 p-4 rounded">
+                            <p class="font-bold mb-2">7. 如果 <code>text = "Python Turtle"</code>，那么 <code>len(text)</code> 等于多少？（别忘了空格也算一个字符哦！）<span class="text-blue-600 ml-2">（2.5分）</span></p>
+                        </div>
+
+                        <div class="bg-gray-50 p-4 rounded">
+                            <p class="font-bold mb-2">8. 怎么让字符串 <code>"乌龟 "</code> 重复 5 次？写出代码。<span class="text-blue-600 ml-2">（2.5分）</span></p>
+                        </div>
+
+                        <div class="bg-gray-50 p-4 rounded">
+                            <p class="font-bold mb-2">9. 让 <code>pen</code> 画一个彩色正方形，每条边用不同颜色：<span class="text-blue-600 ml-2">（2.5分）</span></p>
+                            <pre class="mt-2">import turtle
+pen = turtle.Turtle()
+# 第一条边 - 红色
+pen.color("red")
+pen.forward(100)
+pen.left(90)
+# 第二条边 - 蓝色
+pen.color("_____")  # 填入颜色
+pen.forward(_____)   # 填入距离
+pen.left(90)
+# 继续完成第三、四条边...</pre>
+                        </div>
+
+                        <div class="bg-gray-50 p-4 rounded">
+                            <p class="font-bold mb-2">10. 如果要画一个五边形，每次转弯的角度是多少？（用 360 ÷ 5 来算算看）<span class="text-blue-600 ml-2">（2.5分）</span></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Advanced Exercises -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-bold bg-green-100 p-3 rounded mb-4">进阶练习（11-15题）💪（12.5分）</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="bg-gray-50 p-4 rounded">
+                            <p class="font-bold mb-2">11. 定义一个颜色变量，然后用它画三角形：<span class="text-blue-600 ml-2">（2.5分）</span></p>
+                            <pre class="mt-2">import turtle
+raphael = turtle.Turtle()
+my_favorite_color = "purple"  # 我最喜欢的颜色
+# 用 my_favorite_color 让 raphael 画一个边长 100 的三角形</pre>
+                        </div>
+
+                        <div class="bg-gray-50 p-4 rounded">
+                            <p class="font-bold mb-2">12. 让你的乌龟画一个"L"形状：<span class="text-blue-600 ml-2">（2.5分）</span></p>
+                            <ul class="list-disc ml-6 mt-2">
+                                <li>先让它向前走 150 像素</li>
+                                <li>左转 90 度</li>
+                                <li>再向前走 100 像素</li>
+                                <li>整个图形用绿色 "green"</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-gray-50 p-4 rounded">
+                            <p class="font-bold mb-2">13. 用字符串拼接创建这些句子并打印出来：<span class="text-blue-600 ml-2">（2.5分）</span></p>
+                            <pre class="mt-2">turtle_name = "Leonardo"
+shape = "正方形"
+color = "蓝色"
+# 打印出：
+# 我的乌龟叫 Leonardo
+# Leonardo 会画正方形
+# Leonardo 喜欢蓝色</pre>
+                        </div>
+
+                        <div class="bg-gray-50 p-4 rounded">
+                            <p class="font-bold mb-2">14. 画两个连在一起的正方形（像两个积木块）：<span class="text-blue-600 ml-2">（2.5分）</span></p>
+                            <ul class="list-disc ml-6 mt-2">
+                                <li>先画第一个正方形（边长 80）</li>
+                                <li>画完后继续向前走 80 像素</li>
+                                <li>再画第二个正方形（边长 80）</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-gray-50 p-4 rounded">
+                            <p class="font-bold mb-2">15. 让乌龟画一个"十字"形状：<span class="text-blue-600 ml-2">（2.5分）</span></p>
+                            <ul class="list-disc ml-6 mt-2">
+                                <li>先向前走 50，后退 100，再前进 50 回到中心</li>
+                                <li>右转 90 度</li>
+                                <li>向前走 50，后退 100，再前进 50</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Challenge Problems -->
+                <div>
+                    <h3 class="text-xl font-bold bg-orange-100 p-3 rounded mb-4">挑战题（16-20题）⭐（12.5分）</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="bg-gray-50 p-4 rounded">
+                            <p class="font-bold mb-2">16. 画一个简单的房子🏠：<span class="text-blue-600 ml-2">（2.5分）</span></p>
+                            <pre class="mt-2">import turtle
+builder = turtle.Turtle()
+# 用棕色 "brown" 画正方形底座（边长 100）
+# 用红色 "red" 画三角形屋顶（边长 100）
+# 提示：画完正方形后，要调整位置再画屋顶</pre>
+                        </div>
+
+                        <div class="bg-gray-50 p-4 rounded">
+                            <p class="font-bold mb-2">17. 画一个彩虹五边形🌈，每条边用不同颜色：<span class="text-blue-600 ml-2">（2.5分）</span></p>
+                            <pre class="mt-2">import turtle
+star = turtle.Turtle()
+# 第一条边 - 红色
+star.color("red")
+star.forward(100)
+star.right(72)
+# 第二条边 - 橙色  
+star.color("orange")
+star.forward(100)
+star.right(72)
+# 继续用 "yellow", "green", "blue" 完成剩余三条边</pre>
+                        </div>
+
+                        <div class="bg-gray-50 p-4 rounded">
+                            <p class="font-bold mb-2">18. 根据字符串长度决定正方形大小：<span class="text-blue-600 ml-2">（2.5分）</span></p>
+                            <pre class="mt-2">import turtle
+smart = turtle.Turtle()
+word = "Python"
+side_length = len(word) * 20  # 6 * 20 = 120
+# 用 side_length 作为边长画正方形</pre>
+                        </div>
+
+                        <div class="bg-gray-50 p-4 rounded">
+                            <p class="font-bold mb-2">19. 画一个"阶梯"图案（3级台阶）：<span class="text-blue-600 ml-2">（2.5分）</span></p>
+                            <pre class="mt-2">import turtle
+climber = turtle.Turtle()
+# 第一级：向前30，左转90度，向前30，右转90度
+# 第二级：重复上面的步骤
+# 第三级：再重复一次</pre>
+                        </div>
+
+                        <div class="bg-gray-50 p-4 rounded">
+                            <p class="font-bold mb-2">20. 画一个"信封"图案✉️：<span class="text-blue-600 ml-2">（2.5分）</span></p>
+                            <ul class="list-disc ml-6 mt-2">
+                                <li>先用黄色画长方形（长 150，宽 100）</li>
+                                <li>用红色从左上角画到右下角（对角线）</li>
+                                <li>用红色从右上角画到左下角（另一条对角线）</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Part 2: Math -->
+        <section class="mb-12">
+            <div class="bg-green-600 text-white p-4 rounded-t-lg">
+                <h2 class="text-2xl font-bold">第二部分：数学作业（几何专题）📐</h2>
+                <p class="text-lg mt-1">总分：30分（每题2分）</p>
+            </div>
+            
+            <div class="border-2 border-green-600 border-t-0 rounded-b-lg p-6">
+                <div class="space-y-8">
+                    <!-- Section A -->
+                    <div>
+                        <h3 class="text-lg font-bold bg-green-100 p-2 rounded mb-4">A. 角度计算（8分）</h3>
+                        <div class="space-y-4">
+                            <p><strong>1.</strong> 画正三角形时，乌龟在每个角需要转多少度？<span class="text-green-600 ml-2">（2分）</span></p>
+                            <p><strong>2.</strong> 画正五边形时，乌龟每次转弯的角度是？（360 ÷ 5 = ?）<span class="text-green-600 ml-2">（2分）</span></p>
+                            <p><strong>3.</strong> 如果乌龟每次转 45 度，要转几次才能转完一圈（360度）？<span class="text-green-600 ml-2">（2分）</span></p>
+                            <p><strong>4.</strong> 画正方形时通常转 90 度。如果改成转 270 度，会发生什么？<span class="text-green-600 ml-2">（2分）</span></p>
+                        </div>
+                    </div>
+
+                    <!-- Section B -->
+                    <div>
+                        <h3 class="text-lg font-bold bg-green-100 p-2 rounded mb-4">B. 周长计算（8分）</h3>
+                        <div class="space-y-4">
+                            <p><strong>5.</strong> Leo 画了一个正方形，每条边 75 像素。这个正方形的周长是多少？<span class="text-green-600 ml-2">（2分）</span></p>
+                            <p><strong>6.</strong> Mikey 画了一个长方形，长 120 像素，宽 80 像素。周长是多少？<span class="text-green-600 ml-2">（2分）</span></p>
+                            <p><strong>7.</strong> 如果要画一个周长为 300 像素的正三角形，每条边应该是多少像素？<span class="text-green-600 ml-2">（2分）</span></p>
+                            <p><strong>8.</strong> 画一个正六边形，每条边 50 像素，乌龟总共要走多少像素？<span class="text-green-600 ml-2">（2分）</span></p>
+                        </div>
+                    </div>
+
+                    <!-- Section C -->
+                    <div>
+                        <h3 class="text-lg font-bold bg-green-100 p-2 rounded mb-4">C. 图形组合（6分）</h3>
+                        <div class="space-y-4">
+                            <div>
+                                <p><strong>9.</strong> 画一个房子需要：<span class="text-green-600 ml-2">（2分）</span></p>
+                                <ul class="list-disc ml-8 mt-1">
+                                    <li>一个正方形底座（边长 100）</li>
+                                    <li>一个三角形屋顶（边长 100）</li>
+                                    <li>乌龟总共要画多少像素的线？</li>
+                                </ul>
+                            </div>
+                            <p><strong>10.</strong> 两个正方形并排放，每个边长 60。如果它们共享一条边，总共画几条边？<span class="text-green-600 ml-2">（2分）</span></p>
+                            <div>
+                                <p><strong>11.</strong> 画一个"中"字形状需要：<span class="text-green-600 ml-2">（2分）</span></p>
+                                <ul class="list-disc ml-8 mt-1">
+                                    <li>外面的大正方形（边长 100）</li>
+                                    <li>中间的竖线（长度 100）</li>
+                                    <li>总共多少像素？</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section D -->
+                    <div>
+                        <h3 class="text-lg font-bold bg-green-100 p-2 rounded mb-4">D. 应用题（8分）</h3>
+                        <div class="space-y-4">
+                            <p><strong>12.</strong> 小红想画正八边形。每次转弯的角度是多少？（360 ÷ 8 = ?）<span class="text-green-600 ml-2">（2分）</span></p>
+                            <p><strong>13.</strong> 一个等腰三角形：底边 100 像素，两条腰各 80 像素。周长是多少？<span class="text-green-600 ml-2">（2分）</span></p>
+                            <p><strong>14.</strong> 画 3 个相同的正方形排成一排，每个边长 50 像素，中间不留空。总共画几条边？<span class="text-green-600 ml-2">（2分）</span></p>
+                            <p><strong>15.</strong> 小明的乌龟转了 6 次回到起点，每次转了相同的角度。它画的是几边形？每次转了多少度？<span class="text-green-600 ml-2">（2分）</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Part 3: English -->
+        <section class="mb-12">
+            <div class="bg-purple-600 text-white p-4 rounded-t-lg">
+                <h2 class="text-2xl font-bold">第三部分：英语阅读理解 📖</h2>
+                <p class="text-lg mt-1">总分：20分</p>
+            </div>
+            
+            <div class="border-2 border-purple-600 border-t-0 rounded-b-lg p-6">
+                <!-- Reading Passage -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-bold mb-4">阅读短文</h3>
+                    <div class="bg-purple-50 p-6 rounded-lg">
+                        <h4 class="text-lg font-bold text-center mb-4">The Robot Artist</h4>
+                        <div class="space-y-3 text-gray-700 leading-relaxed">
+                            <p>Tommy has a robot named Sparky. Sparky can draw pictures with simple commands. Tommy types "forward" to make Sparky move. He types "left" or "right" to make Sparky turn.</p>
+                            <p>Today, Tommy wants to draw a house. First, he makes Sparky draw a red square for the walls. Then, Sparky draws a blue triangle for the roof. Finally, he adds a small brown rectangle for the door.</p>
+                            <p>Tommy's sister Lucy watches happily. "Programming is fun!" she says. Tommy agrees. He learns that coding is like giving directions. You must be clear and patient.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vocabulary Exercises -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-bold mb-4">词汇练习</h3>
+                    <p class="text-sm text-gray-600 mb-4">（总分：15分）</p>
+                    
+                    <!-- Spelling -->
+                    <div class="mb-6">
+                        <h4 class="font-bold bg-purple-100 p-2 rounded mb-3">A. 拼写练习 ✍️（8分，每题1分）</h4>
+                        <div class="grid grid-cols-2 gap-4">
+                            <p>1. ro__ot (机器人) <span class="text-purple-600">（1分）</span></p>
+                            <p>2. squ__re (正方形) <span class="text-purple-600">（1分）</span></p>
+                            <p>3. tri__ngle (三角形) <span class="text-purple-600">（1分）</span></p>
+                            <p>4. forw__rd (向前) <span class="text-purple-600">（1分）</span></p>
+                            <p>5. rect__ngle (长方形) <span class="text-purple-600">（1分）</span></p>
+                            <p>6. r__ght (右) <span class="text-purple-600">（1分）</span></p>
+                            <p>7. l__ft (左) <span class="text-purple-600">（1分）</span></p>
+                            <p>8. simpl__ (简单的) <span class="text-purple-600">（1分）</span></p>
+                        </div>
+                    </div>
+
+                    <!-- Vocabulary -->
+                    <div class="mb-6">
+                        <h4 class="font-bold bg-purple-100 p-2 rounded mb-3">B. 词汇填写（4分，每题0.5分）</h4>
+                        <p class="text-sm text-gray-600 mb-3">根据中文意思，写出对应的英文单词：</p>
+                        <div class="grid grid-cols-2 gap-4">
+                            <p>1. 命令：<span class="answer-line"></span><span class="text-purple-600">（0.5分）</span></p>
+                            <p>2. 正方形：<span class="answer-line"></span><span class="text-purple-600">（0.5分）</span></p>
+                            <p>3. 屋顶：<span class="answer-line"></span><span class="text-purple-600">（0.5分）</span></p>
+                            <p>4. 耐心的：<span class="answer-line"></span><span class="text-purple-600">（0.5分）</span></p>
+                            <p>5. 方向/指示：<span class="answer-line"></span><span class="text-purple-600">（0.5分）</span></p>
+                            <p>6. 编程：<span class="answer-line"></span><span class="text-purple-600">（0.5分）</span></p>
+                            <p>7. 长方形：<span class="answer-line"></span><span class="text-purple-600">（0.5分）</span></p>
+                            <p>8. 清楚的：<span class="answer-line"></span><span class="text-purple-600">（0.5分）</span></p>
+                        </div>
+                    </div>
+
+                    <!-- Fill in the blanks -->
+                    <div class="mb-6">
+                        <h4 class="font-bold bg-purple-100 p-2 rounded mb-3">C. 选词填空（3分，每空0.6分）</h4>
+                        <div class="bg-gray-100 p-3 rounded mb-3">
+                            <p class="font-mono">【robot, forward, triangle, patient, simple】</p>
+                        </div>
+                        <div class="space-y-2">
+                            <p>1. Tommy的<span class="answer-line"></span>叫Sparky。<span class="text-purple-600">（0.6分）</span></p>
+                            <p>2. "向前移动"的英文是move <span class="answer-line"></span>。<span class="text-purple-600">（0.6分）</span></p>
+                            <p>3. 屋顶是一个蓝色的<span class="answer-line"></span>。<span class="text-purple-600">（0.6分）</span></p>
+                            <p>4. 编程需要清楚和<span class="answer-line"></span>。<span class="text-purple-600">（0.6分）</span></p>
+                            <p>5. Sparky可以用<span class="answer-line"></span>的命令画画。<span class="text-purple-600">（0.6分）</span></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reading Comprehension -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">阅读理解题（5分）</h3>
+                    <p class="text-sm text-gray-600 mb-4">请用中文回答以下问题：</p>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <p class="font-bold">1. Tommy的机器人叫什么名字？<span class="text-purple-600 ml-2">（0.5分）</span></p>
+                            <div class="border-b border-gray-400 mt-2 mb-4"></div>
+                        </div>
+                        
+                        <div>
+                            <p class="font-bold">2. Tommy用哪些命令控制Sparky？（列出文中提到的三个）<span class="text-purple-600 ml-2">（1分）</span></p>
+                            <div class="border-b border-gray-400 mt-2 mb-4"></div>
+                        </div>
+                        
+                        <div>
+                            <p class="font-bold">3. Tommy画房子的顺序是什么？<span class="text-purple-600 ml-2">（0.75分）</span></p>
+                            <p class="mt-2">先画：<span class="short-answer"></span> 然后画：<span class="short-answer"></span> 最后画：<span class="short-answer"></span></p>
+                        </div>
+                        
+                        <div>
+                            <p class="font-bold">4. 房子的每个部分是什么颜色的？<span class="text-purple-600 ml-2">（0.75分）</span></p>
+                            <p class="mt-2">墙壁：<span class="short-answer"></span> 屋顶：<span class="short-answer"></span> 门：<span class="short-answer"></span></p>
+                        </div>
+                        
+                        <div>
+                            <p class="font-bold">5. Lucy说了什么？她觉得编程怎么样？<span class="text-purple-600 ml-2">（0.5分）</span></p>
+                            <div class="border-b border-gray-400 mt-2 mb-4"></div>
+                        </div>
+                        
+                        <div>
+                            <p class="font-bold">6. Tommy学到了什么？（编程就像什么？）<span class="text-purple-600 ml-2">（1分）</span></p>
+                            <div class="border-b border-gray-400 mt-2 mb-4"></div>
+                        </div>
+                        
+                        <div>
+                            <p class="font-bold">7. 根据文章，给出好的指令需要具备哪两个特点？<span class="text-purple-600 ml-2">（0.5分）</span></p>
+                            <p class="mt-2">①<span class="short-answer"></span> ②<span class="short-answer"></span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grading Sheet -->
+        <div class="page-break"></div>
+        <section class="border-4 border-double border-gray-600 p-8 mb-12 bg-gray-50">
+            <h2 class="text-2xl font-bold text-center mb-6">评分表（教师用）</h2>
+            <p class="text-center text-lg font-semibold mb-6">FS Education 国庆作业包</p>
+            
+            <div class="grid grid-cols-3 gap-4 mb-6">
+                <p>姓名：<span class="answer-line"></span></p>
+                <p>班级：<span class="answer-line"></span></p>
+                <p>日期：<span class="answer-line"></span></p>
+            </div>
+            
+            <div class="bg-white p-6 rounded-lg border-2 border-gray-300">
+                <div class="space-y-3 mb-6">
+                    <div class="flex justify-between items-center border-b pb-2">
+                        <span class="font-bold">Python Turtle 编程部分：</span>
+                        <span>____/50分 （每题2.5分，共20题）</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b pb-2">
+                        <span class="font-bold">数学部分：</span>
+                        <span>____/30分 （每题2分，共15题）</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b pb-2">
+                        <span class="font-bold">英语部分：</span>
+                        <span>____/20分 （拼写8分 + 词汇填写4分 + 选词填空3分 + 阅读理解5分）</span>
+                    </div>
+                    <div class="flex justify-between items-center text-xl font-bold bg-yellow-100 p-3 rounded">
+                        <span>总分：</span>
+                        <span>____/100分</span>
+                    </div>
+                </div>
+                
+                <div class="mb-6">
+                    <p class="font-bold mb-2">等级评定：</p>
+                    <div class="flex space-x-4">
+                        <label class="flex items-center">
+                            <input type="checkbox" class="mr-2"> 优秀(90-100)
+                        </label>
+                        <label class="flex items-center">
+                            <input type="checkbox" class="mr-2"> 良好(75-89)
+                        </label>
+                        <label class="flex items-center">
+                            <input type="checkbox" class="mr-2"> 合格(60-74)
+                        </label>
+                        <label class="flex items-center">
+                            <input type="checkbox" class="mr-2"> 需努力(&lt;60)
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-2 gap-8">
+                    <div>
+                        <p class="font-bold mb-2">家长签名：</p>
+                        <div class="border-b-2 border-gray-400"></div>
+                    </div>
+                    <div>
+                        <p class="font-bold mb-2">老师评语：</p>
+                        <div class="border-b border-gray-400 mb-3"></div>
+                        <div class="border-b border-gray-400 mb-3"></div>
+                        <div class="border-b border-gray-400"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <div class="text-center py-4 border-t-2 border-gray-300">
+            <p class="text-lg font-bold">FS Education</p>
+            <p class="text-sm text-gray-600">未来领域 | 编程 | 机器人 | 奥数 | 物理</p>
+        </div>
+
+        <!-- Vocabulary Reference (Separate Page) -->
+        <div class="page-break"></div>
+        <div class="mt-16 pt-8 border-t-4 border-red-600">
+            <div class="bg-red-100 border-2 border-red-500 rounded-lg p-6 mb-6">
+                <h2 class="text-2xl font-bold text-center text-red-700 mb-2">⚠️ 词汇表（参考用）⚠️</h2>
+                <p class="text-center text-red-600 font-bold">此页供家长或复习时参考，学生做词汇练习时请勿查看！</p>
+            </div>
+            
+            <div class="bg-gray-50 rounded-lg p-6">
+                <h3 class="text-xl font-bold mb-4 text-center">FS Education 教学参考资料</h3>
+                
+                <div class="grid grid-cols-1 gap-3">
+                    <div class="flex"><span class="font-bold mr-2">1.</span> <strong>robot</strong> (机器人) - 可以执行任务的机器</div>
+                    <div class="flex"><span class="font-bold mr-2">2.</span> <strong>commands</strong> (命令) - 告诉某物做什么的指令</div>
+                    <div class="flex"><span class="font-bold mr-2">3.</span> <strong>forward</strong> (向前) - 朝前面的方向移动</div>
+                    <div class="flex"><span class="font-bold mr-2">4.</span> <strong>left</strong> (左) - 左边的方向</div>
+                    <div class="flex"><span class="font-bold mr-2">5.</span> <strong>right</strong> (右) - 右边的方向</div>
+                    <div class="flex"><span class="font-bold mr-2">6.</span> <strong>square</strong> (正方形) - 四条边相等的形状</div>
+                    <div class="flex"><span class="font-bold mr-2">7.</span> <strong>triangle</strong> (三角形) - 有三条边的形状</div>
+                    <div class="flex"><span class="font-bold mr-2">8.</span> <strong>rectangle</strong> (长方形) - 对边相等的四边形</div>
+                    <div class="flex"><span class="font-bold mr-2">9.</span> <strong>roof</strong> (屋顶) - 房子的顶部</div>
+                    <div class="flex"><span class="font-bold mr-2">10.</span> <strong>programming</strong> (编程) - 给计算机下达指令</div>
+                    <div class="flex"><span class="font-bold mr-2">11.</span> <strong>coding</strong> (编码) - 编程的另一种说法</div>
+                    <div class="flex"><span class="font-bold mr-2">12.</span> <strong>directions</strong> (方向/指示) - 如何做某事的说明</div>
+                    <div class="flex"><span class="font-bold mr-2">13.</span> <strong>clear</strong> (清楚的) - 容易理解的</div>
+                    <div class="flex"><span class="font-bold mr-2">14.</span> <strong>patient</strong> (耐心的) - 能够等待不着急的</div>
+                    <div class="flex"><span class="font-bold mr-2">15.</span> <strong>simple</strong> (简单的) - 不复杂的</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
